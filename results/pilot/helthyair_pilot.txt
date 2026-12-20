@@ -1,0 +1,38 @@
+8969c329130578401ad5d4cf8bb20a383cd0520f7faa4b8cd83e5c00c5e5c2f2
+(52548, 10) 2021-02-23 21:00:00 2022-06-21 17:00:00 0 date               0
+Station_No         0
+TSP               60
+PM2.5              0
+O3             10610
+CO              9065
+NO2             5666
+SO2            11006
+Temperature     4437
+Humidity        4432
+dtype: int64
+1 11589 3697 {'Station_No': 0.32, 'TSP': 0.32, 'PM2.5': 0.32, 'O3': 0.81, 'CO': 0.32, 'NO2': 0.81, 'SO2': 0.81, 'Temperature': 0.32, 'Humidity': 0.32}
+2 11589 2232 {'Station_No': 0.19, 'TSP': 0.19, 'PM2.5': 0.19, 'O3': 0.19, 'CO': 0.97, 'NO2': 0.19, 'SO2': 0.19, 'Temperature': 0.19, 'Humidity': 0.19}
+3 11589 3171 {'Station_No': 0.27, 'TSP': 0.27, 'PM2.5': 0.27, 'O3': 0.27, 'CO': 0.27, 'NO2': 0.27, 'SO2': 0.28, 'Temperature': 0.27, 'Humidity': 0.27}
+4 11589 1638 {'Station_No': 0.14, 'TSP': 0.14, 'PM2.5': 0.14, 'O3': 0.14, 'CO': 0.14, 'NO2': 0.14, 'SO2': 0.14, 'Temperature': 0.14, 'Humidity': 0.14}
+5 11589 4158 {'Station_No': 0.36, 'TSP': 0.36, 'PM2.5': 0.36, 'O3': 0.78, 'CO': 0.36, 'NO2': 0.36, 'SO2': 0.79, 'Temperature': 0.74, 'Humidity': 0.74}
+6 11570 2071 {'Station_No': 0.18, 'TSP': 0.18, 'PM2.5': 0.18, 'O3': 0.18, 'CO': 0.18, 'NO2': 0.18, 'SO2': 0.21, 'Temperature': 0.18, 'Humidity': 0.18}
+train/test 39500 13042
+       station
+False  1          50
+       2          58
+       3          83
+       4          63
+       5          52
+       6          70
+True   1           7
+       2           9
+       3          18
+       4          40
+       5           6
+       6          12
+Name: mask_PM2.5, dtype: int64
+outage now 92 aux missing 6801
+persistence [np.float64(7.6724), np.float64(7.1663), np.float64(33.4068)]
+ffill [np.float64(7.0834), np.float64(7.0032), np.float64(14.4688)]
+mask [np.float64(7.1805), np.float64(7.1184), np.float64(13.2868)]
+age [np.float64(6.9833), np.float64(6.9186), np.float64(13.2491)]
