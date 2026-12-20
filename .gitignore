@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# TabM training files
+/vendor/tabm/paper/data/
+/vendor/tabm/paper/cache/
+/vendor/tabm/paper/local/
+/vendor/tabm/paper/exp/reproduce/
+
+!/vendor/tabm/paper/lib/
