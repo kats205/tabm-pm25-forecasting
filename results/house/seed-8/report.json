@@ -1,0 +1,62 @@
+{
+    "function": "bin\\model.main",
+    "gpus": [
+        "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+    ],
+    "config": {
+        "seed": 8,
+        "batch_size": 256,
+        "patience": 16,
+        "n_epochs": -1,
+        "gradient_clipping_norm": 1.0,
+        "amp": true,
+        "data": {
+            "cache": true,
+            "path": "data/house",
+            "num_policy": "noisy-quantile"
+        },
+        "optimizer": {
+            "type": "AdamW",
+            "lr": 0.002084594930527756,
+            "weight_decay": 0.0001393628533936098
+        },
+        "model": {
+            "arch_type": "tabm",
+            "k": 32,
+            "share_training_batches": false,
+            "backbone": {
+                "type": "MLP",
+                "n_blocks": 5,
+                "d_block": 784,
+                "dropout": 0.0
+            }
+        }
+    },
+    "n_parameters": 2848032,
+    "prediction_type": "labels",
+    "epoch_size": 57,
+    "best_step": 1311,
+    "metrics": {
+        "train": {
+            "rmse": 11770.121494700044,
+            "mae": 7848.0205078125,
+            "r2": 0.9489838995241676,
+            "score": -11770.121494700044
+        },
+        "val": {
+            "rmse": 27487.24678828347,
+            "mae": 14015.990234375,
+            "r2": 0.7464585095140868,
+            "score": -27487.24678828347
+        },
+        "test": {
+            "rmse": 30225.724672867647,
+            "mae": 14504.7314453125,
+            "r2": 0.683538212411932,
+            "score": -30225.724672867647
+        }
+    },
+    "time": "0:01:20.003260",
+    "chunk_size": null,
+    "eval_batch_size": 32768
+}
